@@ -1,0 +1,23 @@
+<resources>
+    <!-- Espessura do traço das linhas-guia -->
+    <dimen name="guideline_stroke_width">3dp</dimen>
+
+    <!-- Raio do círculo indicador do ponto de origem -->
+    <dimen name="origin_marker_radius">10dp</dimen>
+
+    <!-- Raio do círculo indicador do ponto de direção/mira -->
+    <dimen name="target_marker_radius">8dp</dimen>
+
+    <!-- Raio da área de toque para arrastar os marcadores -->
+    <dimen name="touch_drag_radius">36dp</dimen>
+
+    <!-- Comprimento do segmento tracejado e do espaço (em modo reflexão) -->
+    <dimen name="dash_length">14dp</dimen>
+    <dimen name="dash_gap">8dp</dimen>
+
+    <!-- Posição e padding do botão flutuante de troca de modo -->
+    <dimen name="toggle_button_margin">16dp</dimen>
+    <dimen name="toggle_button_padding_h">14dp</dimen>
+    <dimen name="toggle_button_padding_v">8dp</dimen>
+    <dimen name="toggle_button_text_size">13sp</dimen>
+</resources>

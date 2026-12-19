@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Guideline Overlay</string>
+    <string name="title_main">Overlay de Linhas-Guia</string>
+    <string name="desc_main">Ferramenta genérica para exibir linhas de mira sobrepostas à tela, com suporte a modo reto, modo refletido e ocultação por movimento (shake).</string>
+    <string name="btn_grant_permission">Conceder permissão de sobreposição</string>
+    <string name="btn_start_overlay">Iniciar Overlay</string>
+    <string name="btn_stop_overlay">Parar Overlay</string>
+    <string name="status_permission_ok">Permissão de sobreposição: CONCEDIDA</string>
+    <string name="status_permission_missing">Permissão de sobreposição: PENDENTE</string>
+    <string name="notification_channel_name">Serviço de Overlay</string>
+    <string name="notification_title">Guideline Overlay ativo</string>
+    <string name="notification_text">Agite o aparelho para mostrar ou ocultar as linhas-guia.</string>
+    <string name="btn_toggle_straight">Modo: Reta</string>
+    <string name="btn_toggle_reflected">Modo: Reflexão</string>
+    <string name="permission_denied_toast">Ative a permissão de sobreposição para iniciar o overlay.</string>
+</resources>
